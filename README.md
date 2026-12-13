@@ -6,13 +6,13 @@
 
 The source of my personal portfolio, live at **[janicewillafrancisco.com](https://www.janicewillafrancisco.com)**.
 
-I'm a freelance web designer and AI-assisted developer based in the Philippines, building conversion-focused websites for small businesses worldwide. This site is where clients see my work, my process, and how to start a project with me.
+I'm a freelance web designer and AI video creator based in the Philippines, building conversion-focused websites and AI-powered videos for small businesses worldwide. This site is where clients see my work, my process, and how to start a project with me.
 
 ## What's inside
 
 - **Hero** with a clear value headline and editorial portrait
 - **About** — my background and how I work
-- **Services** — web design, SEO and AI-assisted business support
+- **Services** — web design, AI video editing and creation, SEO and AI-assisted business support
 - **Process & pricing** — a 7-day timeline for standard websites, with starting prices
 - **Skills and experience**
 - **Showreel** — an auto-playing reel of 8 live client and demo sites
@@ -32,7 +32,7 @@ I'm a freelance web designer and AI-assisted developer based in the Philippines,
 
 ## Work with me
 
-Need a website that builds trust and brings in clients?
+Need a website or video content that builds trust and brings in clients?
 
 - Website: [janicewillafrancisco.com](https://www.janicewillafrancisco.com)
 - Email: [hello@janicewillafrancisco.com](mailto:hello@janicewillafrancisco.com)
