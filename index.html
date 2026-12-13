@@ -32,7 +32,7 @@
 <meta name="twitter:image:alt" content="Janice Willa Francisco, web designer and developer">
 
 <!-- Structured data -->
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://www.janicewillafrancisco.com/#person","name":"Janice Willa Francisco","alternateName":["Janice Willa","Janice Francisco"],"jobTitle":"Web Designer & AI-Assisted Developer","url":"https://www.janicewillafrancisco.com/","image":"https://www.janicewillafrancisco.com/assets/janice-hero.webp","email":"mailto:hello@janicewillafrancisco.com","address":{"@type":"PostalAddress","addressLocality":"Mandaluyong","addressRegion":"Metro Manila","addressCountry":"PH"},"knowsAbout":["Web design","Web development","UI/UX design","Responsive design","Landing pages","SEO","React","AI-assisted development","Notion systems"],"sameAs":["https://www.linkedin.com/in/janicewilla-badua-79a719200","https://github.com/janice959","https://nexscaledigital.shop"]},{"@type":"ProfessionalService","@id":"https://www.janicewillafrancisco.com/#service","name":"Janice Willa Francisco — Web Design & Development","url":"https://www.janicewillafrancisco.com/","image":"https://www.janicewillafrancisco.com/og-image.jpg","founder":{"@id":"https://www.janicewillafrancisco.com/#person"},"address":{"@type":"PostalAddress","addressLocality":"Mandaluyong","addressRegion":"Metro Manila","addressCountry":"PH"},"areaServed":[{"@type":"Country","name":"Philippines"},{"@type":"Place","name":"Worldwide"}],"serviceType":["Web Design & Development","SEO & Performance","AI-Assisted Virtual Assistant","AI Administrative Assistant"]},{"@type":"WebSite","@id":"https://www.janicewillafrancisco.com/#website","url":"https://www.janicewillafrancisco.com/","name":"Janice Willa Francisco","inLanguage":"en","publisher":{"@id":"https://www.janicewillafrancisco.com/#person"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://www.janicewillafrancisco.com/#person","name":"Janice Willa Francisco","alternateName":["Janice Willa","Janice Francisco"],"jobTitle":"Web Designer & AI-Assisted Developer","url":"https://www.janicewillafrancisco.com/","image":"https://www.janicewillafrancisco.com/assets/janice-hero.webp","email":"mailto:hello@janicewillafrancisco.com","address":{"@type":"PostalAddress","addressLocality":"Mandaluyong","addressRegion":"Metro Manila","addressCountry":"PH"},"knowsAbout":["Web design","Web development","UI/UX design","Responsive design","Landing pages","SEO","React","AI-assisted development","AI video editing","Short-form video","AI avatar video","Notion systems"],"sameAs":["https://www.linkedin.com/in/janicewilla-badua-79a719200","https://github.com/janice959","https://nexscaledigital.shop"]},{"@type":"ProfessionalService","@id":"https://www.janicewillafrancisco.com/#service","name":"Janice Willa Francisco — Web Design & Development","url":"https://www.janicewillafrancisco.com/","image":"https://www.janicewillafrancisco.com/og-image.jpg","founder":{"@id":"https://www.janicewillafrancisco.com/#person"},"address":{"@type":"PostalAddress","addressLocality":"Mandaluyong","addressRegion":"Metro Manila","addressCountry":"PH"},"areaServed":[{"@type":"Country","name":"Philippines"},{"@type":"Place","name":"Worldwide"}],"serviceType":["Web Design & Development","AI Video Editing & Creation","SEO & Performance","AI-Assisted Virtual Assistant","AI Administrative Assistant"]},{"@type":"WebSite","@id":"https://www.janicewillafrancisco.com/#website","url":"https://www.janicewillafrancisco.com/","name":"Janice Willa Francisco","inLanguage":"en","publisher":{"@id":"https://www.janicewillafrancisco.com/#person"}}]}</script>
 
 <!-- Icons & app manifest -->
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
@@ -1000,6 +1000,7 @@ footer{padding:3rem 5%;border-top:1px solid var(--border);background:var(--bg3);
   .svc-row{grid-template-columns:1fr;gap:1rem}
   .svc-thumb{display:block;aspect-ratio:16/8;border-radius:8px;overflow:hidden;background:var(--bg3);border:1px solid var(--border)}
   .svc-thumb img{width:100%;height:100%;object-fit:cover;object-position:50% var(--pos);display:block}
+  .svc-thumb-video{display:grid;place-items:center;color:#F7F6F2;background:radial-gradient(circle at 30% 20%,#5C6F7C,#1F2A33 70%)}
   .svc-go{padding-top:0}
   .svc-go-label{opacity:1;transform:none}
   .svc-go-icon{width:40px;height:40px}
@@ -1347,7 +1348,7 @@ footer ::selection{background:rgba(185,207,224,0.35);color:#fff}
     <img src="assets/janice-hero.webp" srcset="assets/janice-hero-680.webp 680w, assets/janice-hero.webp 1080w" sizes="(max-width:860px) min(84vw, 400px), 480px" alt="Janice Willa Francisco, web designer and developer" width="1080" height="1446" fetchpriority="high">
   </div>
   <div class="mc-copy">
-    <p class="mc-who mc-in"><b>Janice Willa Francisco</b><span>Web Designer &amp; Developer</span></p>
+    <p class="mc-who mc-in"><b>Janice Willa Francisco</b><span>Web Designer &amp; AI Video Creator</span></p>
     <h1 class="mc-head"><span class="mc-l"><span>Websites that build trust</span></span> <span class="mc-l"><span>and win clients.</span></span></h1>
     <p class="mc-desc mc-in">I design and build clean, strategic websites that help businesses establish credibility, attract the right clients, and scale their online presence — beautifully.</p>
     <div class="mc-btns mc-in">
@@ -1419,6 +1420,15 @@ footer ::selection{background:rgba(185,207,224,0.35);color:#fff}
           </div>
           <span class="svc-go"><span class="svc-go-label">Enquire</span><span class="svc-go-icon"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></span>
         </a>
+        <a href="#contact" class="svc-row sr" data-i="4">
+          <span class="svc-thumb svc-thumb-video" aria-hidden="true"><svg width="54" height="54" viewBox="0 0 54 54" fill="none"><circle cx="27" cy="27" r="26" stroke="currentColor" stroke-opacity=".5"/><path d="M22 18l14 9-14 9z" fill="currentColor"/></svg></span>
+          <h3 class="svc-name">AI Video <em>Editing &amp; Creation</em></h3>
+          <div class="svc-body">
+            <p class="svc-desc">Scroll-stopping videos made with AI — edited, captioned and ready to post for your brand. Priced per project.</p>
+            <ul class="svc-tags"><li>Short-form reels (TikTok, Reels, Shorts)</li><li>Faceless YouTube &amp; explainers</li><li>AI avatar &amp; UGC-style ads</li><li>Scripts, voiceover &amp; captions</li></ul>
+          </div>
+          <span class="svc-go"><span class="svc-go-label">Enquire</span><span class="svc-go-icon"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></span>
+        </a>
         <a href="#contact" class="svc-row sr" data-i="1" style="--pos:0%">
           <span class="svc-thumb"><img src="assets/work/nordic.webp" srcset="assets/work/nordic-760.webp 760w, assets/work/nordic.webp 1280w" sizes="(max-width:860px) 90vw, 860px" alt="" width="1280" height="2400" loading="lazy" decoding="async"></span>
           <h3 class="svc-name">SEO <em>&amp; Performance</em></h3>
@@ -1473,7 +1483,7 @@ footer ::selection{background:rgba(185,207,224,0.35);color:#fff}
       <div class="price-grid">
         <div class="price-card sr"><h4>Website Development</h4><p class="price-amt"><span>from</span> ₱8,500 <small>/ $150</small></p><p class="price-desc">A multi-page business website built for credibility and conversion.</p></div>
         <div class="price-card sr"><h4>Landing Page</h4><p class="price-amt"><span>from</span> ₱4,500 <small>/ $80</small></p><p class="price-desc">A single page designed around one action, such as a booking or enquiry.</p></div>
-        <div class="price-card sr price-card-custom"><h4>E-commerce & Custom Builds</h4><p class="price-amt price-quote">Custom quote</p><p class="price-desc">Online shops and larger projects, scoped and priced to your needs.</p></div>
+        <div class="price-card sr price-card-custom"><h4>E-commerce & Custom Builds</h4><p class="price-amt price-quote">Custom quote</p><p class="price-desc">Online shops, larger builds and AI video projects, scoped and priced to your needs.</p></div>
         <div class="price-card sr price-card-hourly"><div><h4>Hourly Support</h4><p class="price-desc">Website updates and edits, AI-assisted virtual assistance and admin work. The rate depends on the task.</p></div><p class="price-amt">$8–$15 <small>/ hour</small></p></div>
       </div>
       <div class="proc-cta fade-up"><p>Final pricing always follows a written scope, so the number you approve is the number you pay.</p><a href="#contact" class="btn-primary">Get a Quote</a></div>
@@ -1677,7 +1687,7 @@ footer ::selection{background:rgba(185,207,224,0.35);color:#fff}
 
           <div class="form-row"><div class="form-group"><label class="form-label" for="cf-first">First Name</label><input id="cf-first" name="first_name" type="text" class="form-input" placeholder="Jane" required></div><div class="form-group"><label class="form-label" for="cf-last">Last Name</label><input id="cf-last" name="last_name" type="text" class="form-input" placeholder="Smith" required></div></div>
           <div class="form-group"><label class="form-label" for="cf-email">Email Address</label><input id="cf-email" name="email" type="email" class="form-input" placeholder="jane@company.com" required></div>
-          <div class="form-group"><label class="form-label" for="cf-type">Project Type</label><select id="cf-type" name="project_type" class="form-input" required><option value="" disabled selected>Select a service...</option><option>Web Design &amp; Development</option><option>SEO &amp; Performance</option><option>AI-Assisted Virtual Assistant</option><option>AI Administrative Assistant</option><option>Landing Page Design</option><option>Website Redesign</option><option>UI/UX Design</option><option>Other</option></select></div>
+          <div class="form-group"><label class="form-label" for="cf-type">Project Type</label><select id="cf-type" name="project_type" class="form-input" required><option value="" disabled selected>Select a service...</option><option>Web Design &amp; Development</option><option>AI Video Editing &amp; Creation</option><option>SEO &amp; Performance</option><option>AI-Assisted Virtual Assistant</option><option>AI Administrative Assistant</option><option>Landing Page Design</option><option>Website Redesign</option><option>UI/UX Design</option><option>Other</option></select></div>
           <div class="form-group"><label class="form-label" for="cf-msg">Tell Me About Your Project</label><textarea id="cf-msg" name="message" class="form-input" placeholder="Share your vision, goals, and timeline..." required></textarea></div>
           <button type="submit" class="btn-primary" style="align-self:flex-start">Send Message</button>
           <p id="cf-status" role="status" aria-live="polite" style="margin-top:1rem;font-size:0.9rem;display:none"></p>
