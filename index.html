@@ -813,37 +813,34 @@ footer{padding:3rem 5%;border-top:1px solid var(--border);background:var(--bg3);
 }
 
 /* ==== VIDEO WORK ==== */
-.vw-grid{display:grid;grid-template-columns:repeat(2,minmax(0,290px)) minmax(0,1fr);gap:clamp(1.2rem,2.6vw,2.2rem);align-items:end;margin-top:clamp(2.2rem,4.5vw,3.4rem)}
+.vw-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(1rem,1.8vw,1.4rem);margin-top:clamp(2.2rem,4.5vw,3.4rem)}
 .vw-card{margin:0;opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .9s cubic-bezier(.16,1,.3,1)}
 .vw-card.visible{opacity:1;transform:none}
-.vw-card:nth-child(2){transition-delay:.1s}
-.vw-frame{position:relative;aspect-ratio:9/16;border-radius:22px;overflow:hidden;background:#1F2A33;border:6px solid #1A1A1A;box-shadow:0 30px 60px -28px rgba(26,26,26,0.55),0 8px 20px -10px rgba(26,26,26,0.3)}
+.vw-card:nth-child(2){transition-delay:.07s}.vw-card:nth-child(3){transition-delay:.14s}.vw-card:nth-child(4){transition-delay:.21s}.vw-card:nth-child(5){transition-delay:.28s}
+.vw-frame{position:relative;aspect-ratio:9/16;border-radius:20px;overflow:hidden;background:#1F2A33;border:5px solid #1A1A1A;box-shadow:0 26px 50px -26px rgba(26,26,26,0.55),0 8px 18px -10px rgba(26,26,26,0.3);transition:transform .5s cubic-bezier(.16,1,.3,1)}
+.vw-card.is-playing .vw-frame{transform:translateY(-4px)}
 .vw-frame video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;background:#1F2A33}
 .vw-play{position:absolute;inset:0;display:grid;place-items:center;border:0;background:linear-gradient(180deg,transparent 55%,rgba(10,15,14,0.35));color:#F7F6F2;transition:opacity .3s ease}
 .vw-play svg{filter:drop-shadow(0 4px 14px rgba(0,0,0,0.4))}
 .vw-card.is-playing .vw-play{opacity:0}
-.vw-sound{position:absolute;right:10px;bottom:10px;z-index:2;display:flex;align-items:center;gap:6px;min-height:34px;padding:0 12px;border:0;border-radius:999px;background:rgba(14,21,19,0.72);color:#F7F6F2;font:500 .66rem/1 'Inter',sans-serif;letter-spacing:.12em;text-transform:uppercase;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.vw-sound{position:absolute;right:8px;bottom:8px;z-index:2;display:flex;align-items:center;gap:6px;min-height:32px;padding:0 11px;border:0;border-radius:999px;background:rgba(14,21,19,0.72);color:#F7F6F2;font:500 .62rem/1 'Inter',sans-serif;letter-spacing:.12em;text-transform:uppercase;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
 .vw-sound .vw-on{display:none}
 .vw-card.has-sound .vw-sound .vw-on{display:inline}
 .vw-card.has-sound .vw-sound .vw-off{display:none}
-.vw-cap{padding:1rem .2rem 0}
-.vw-tag{font-size:.64rem;letter-spacing:.16em;text-transform:uppercase;color:#B07272;font-weight:600}
-.vw-title{font-family:'Playfair Display',serif;font-size:1.15rem;font-weight:500;line-height:1.3;color:var(--text);margin:.35rem 0 .35rem}
-.vw-desc{font-size:.85rem;line-height:1.55;color:var(--text2)}
-.vw-note{align-self:center;padding:clamp(1.4rem,2.5vw,2rem);border:1px solid rgba(201,139,139,0.3);background:rgba(244,228,226,0.55);border-radius:14px}
-.vw-note .vw-tag{display:block;margin-bottom:.6rem}
-.vw-note p{font-size:.92rem;line-height:1.65;color:var(--text2)}
-.vw-note a{display:inline-flex;align-items:center;gap:8px;margin-top:1rem;color:var(--text);font-weight:500;font-size:.88rem;text-decoration:none;border-bottom:1px solid rgba(26,26,26,0.25);padding-bottom:2px;transition:border-color .3s,color .3s}
-.vw-note a:hover{color:var(--accent);border-color:var(--accent)}
-@media(max-width:900px){
-  .vw-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .vw-note{grid-column:1/-1}
+.vw-cap{padding:.95rem .15rem 0}
+.vw-tag{font-size:.6rem;letter-spacing:.16em;text-transform:uppercase;color:#B07272;font-weight:600}
+.vw-title{font-family:'Playfair Display',serif;font-size:1.05rem;font-weight:500;line-height:1.3;color:var(--text);margin:.35rem 0}
+.vw-desc{font-size:.8rem;line-height:1.55;color:var(--text2)}
+.vw-hint{display:none;margin-top:.4rem;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--text3)}
+@media(max-width:1100px){
+  .vw-grid{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:clamp(210px,30vw,250px);overflow-x:auto;scroll-snap-type:x mandatory;margin-left:-5vw;margin-right:-5vw;padding:0 5vw 1rem;scroll-padding:0 5vw;scrollbar-width:none}
+  .vw-grid::-webkit-scrollbar{display:none}
+  .vw-card{scroll-snap-align:start}
+  .vw-hint{display:block}
 }
 @media(max-width:560px){
-  .vw-grid{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:78%;overflow-x:auto;scroll-snap-type:x mandatory;margin-left:-1.5rem;margin-right:-1.5rem;padding:0 1.5rem 1rem;scrollbar-width:none}
-  .vw-grid::-webkit-scrollbar{display:none}
-  .vw-card,.vw-note{scroll-snap-align:center}
-  .vw-note{grid-column:auto}
+  .vw-grid{grid-auto-columns:72%}
+  .vw-card{scroll-snap-align:center}
 }
 @media (prefers-reduced-motion:reduce){.vw-card{opacity:1;transform:none}}
 
@@ -1505,13 +1502,14 @@ footer ::selection{background:rgba(185,207,224,0.35);color:#fff}
     <div class="section-label fade-up">Video Work</div>
     <h2 class="section-title fade-up fade-up-d1">AI Videos That <span class="italic">Get Watched</span></h2>
     <div class="sr-underline fade-up fade-up-d2"></div>
-    <p class="services-intro fade-up fade-up-d2">A few short-form videos I've made with AI, from script and visuals to voiceover and captions. Tap a video to play it, and turn the sound on.</p>
+    <p class="services-intro fade-up fade-up-d2">Short-form videos I've made with AI, from explainers and stories to a realistic AI model for fashion. Tap any video to play it, and turn the sound on.</p>
+    <p class="vw-hint" aria-hidden="true">Swipe to see more &rarr;</p>
 
     <div class="vw-grid">
       <figure class="vw-card" data-vw>
         <div class="vw-frame">
           <video src="assets/video/five-laws.mp4" poster="assets/video/five-laws.webp" muted loop playsinline preload="none" aria-label="5 Laws That Sound Made Up"></video>
-          <button type="button" class="vw-play" aria-label="Play video: 5 Laws That Sound Made Up"><svg width="58" height="58" viewBox="0 0 54 54" fill="none" aria-hidden="true"><circle cx="27" cy="27" r="26" fill="rgba(14,21,19,0.45)" stroke="currentColor" stroke-opacity=".6"/><path d="M22 18l14 9-14 9z" fill="currentColor"/></svg></button>
+          <button type="button" class="vw-play" aria-label="Play video: 5 Laws That Sound Made Up"><svg width="54" height="54" viewBox="0 0 54 54" fill="none" aria-hidden="true"><circle cx="27" cy="27" r="26" fill="rgba(14,21,19,0.45)" stroke="currentColor" stroke-opacity=".6"/><path d="M22 18l14 9-14 9z" fill="currentColor"/></svg></button>
           <button type="button" class="vw-sound" aria-pressed="false" aria-label="Turn sound on"><svg width="13" height="13" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M2 6h3l4-3v10l-4-3H2z"/></svg><span class="vw-off">Sound off</span><span class="vw-on">Sound on</span></button>
         </div>
         <figcaption class="vw-cap">
@@ -1522,8 +1520,19 @@ footer ::selection{background:rgba(185,207,224,0.35);color:#fff}
       </figure>
       <figure class="vw-card" data-vw>
         <div class="vw-frame">
+          <video src="assets/video/ai-model.mp4" poster="assets/video/ai-model.webp" muted loop playsinline preload="none" aria-label="AI Fashion Model"></video>
+          <button type="button" class="vw-play" aria-label="Play video: AI Fashion Model"><svg width="54" height="54" viewBox="0 0 54 54" fill="none" aria-hidden="true"><circle cx="27" cy="27" r="26" fill="rgba(14,21,19,0.45)" stroke="currentColor" stroke-opacity=".6"/><path d="M22 18l14 9-14 9z" fill="currentColor"/></svg></button>
+        </div>
+        <figcaption class="vw-cap">
+          <span class="vw-tag">AI Model &middot; Fashion</span>
+          <h3 class="vw-title">AI Fashion Model</h3>
+          <p class="vw-desc">A realistic AI model wearing a real outfit, with natural movement and soft studio light. No photoshoot needed.</p>
+        </figcaption>
+      </figure>
+      <figure class="vw-card" data-vw>
+        <div class="vw-frame">
           <video src="assets/video/mississippi.mp4" poster="assets/video/mississippi.webp" muted loop playsinline preload="none" aria-label="What If the Mississippi Left New Orleans?"></video>
-          <button type="button" class="vw-play" aria-label="Play video: What If the Mississippi Left New Orleans?"><svg width="58" height="58" viewBox="0 0 54 54" fill="none" aria-hidden="true"><circle cx="27" cy="27" r="26" fill="rgba(14,21,19,0.45)" stroke="currentColor" stroke-opacity=".6"/><path d="M22 18l14 9-14 9z" fill="currentColor"/></svg></button>
+          <button type="button" class="vw-play" aria-label="Play video: What If the Mississippi Left New Orleans?"><svg width="54" height="54" viewBox="0 0 54 54" fill="none" aria-hidden="true"><circle cx="27" cy="27" r="26" fill="rgba(14,21,19,0.45)" stroke="currentColor" stroke-opacity=".6"/><path d="M22 18l14 9-14 9z" fill="currentColor"/></svg></button>
           <button type="button" class="vw-sound" aria-pressed="false" aria-label="Turn sound on"><svg width="13" height="13" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M2 6h3l4-3v10l-4-3H2z"/></svg><span class="vw-off">Sound off</span><span class="vw-on">Sound on</span></button>
         </div>
         <figcaption class="vw-cap">
@@ -1532,11 +1541,30 @@ footer ::selection{background:rgba(185,207,224,0.35);color:#fff}
           <p class="vw-desc">A documentary-style story told with animated maps, 3D terrain and data callouts.</p>
         </figcaption>
       </figure>
-      <aside class="vw-note fade-up">
-        <span class="vw-tag">AI Stories</span>
-        <p>I also create animated AI stories with original characters and voiceover, posted on my page, Soulspire.</p>
-        <a href="https://www.facebook.com/reel/1148774118024651" target="_blank" rel="noopener">Watch on Facebook <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3.5 8.5l5-5M4.5 3.5h4v4"/></svg></a>
-      </aside>
+      <figure class="vw-card" data-vw>
+        <div class="vw-frame">
+          <video src="assets/video/true-love.mp4" poster="assets/video/true-love.webp" muted loop playsinline preload="none" aria-label="True Love?"></video>
+          <button type="button" class="vw-play" aria-label="Play video: True Love?"><svg width="54" height="54" viewBox="0 0 54 54" fill="none" aria-hidden="true"><circle cx="27" cy="27" r="26" fill="rgba(14,21,19,0.45)" stroke="currentColor" stroke-opacity=".6"/><path d="M22 18l14 9-14 9z" fill="currentColor"/></svg></button>
+          <button type="button" class="vw-sound" aria-pressed="false" aria-label="Turn sound on"><svg width="13" height="13" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M2 6h3l4-3v10l-4-3H2z"/></svg><span class="vw-off">Sound off</span><span class="vw-on">Sound on</span></button>
+        </div>
+        <figcaption class="vw-cap">
+          <span class="vw-tag">AI Story</span>
+          <h3 class="vw-title">True Love?</h3>
+          <p class="vw-desc">A short animated story with original characters and an emotional twist.</p>
+        </figcaption>
+      </figure>
+      <figure class="vw-card" data-vw>
+        <div class="vw-frame">
+          <video src="assets/video/comic-story.mp4" poster="assets/video/comic-story.webp" muted loop playsinline preload="none" aria-label="Success Isn't How High You Climb"></video>
+          <button type="button" class="vw-play" aria-label="Play video: Success Isn't How High You Climb"><svg width="54" height="54" viewBox="0 0 54 54" fill="none" aria-hidden="true"><circle cx="27" cy="27" r="26" fill="rgba(14,21,19,0.45)" stroke="currentColor" stroke-opacity=".6"/><path d="M22 18l14 9-14 9z" fill="currentColor"/></svg></button>
+          <button type="button" class="vw-sound" aria-pressed="false" aria-label="Turn sound on"><svg width="13" height="13" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M2 6h3l4-3v10l-4-3H2z"/></svg><span class="vw-off">Sound off</span><span class="vw-on">Sound on</span></button>
+        </div>
+        <figcaption class="vw-cap">
+          <span class="vw-tag">AI Story &middot; Comic</span>
+          <h3 class="vw-title">Success Isn't How High You Climb</h3>
+          <p class="vw-desc">A black-and-white comic-style story with sound effects, captions and a closing message.</p>
+        </figcaption>
+      </figure>
     </div>
   </div>
 </section>
@@ -2228,31 +2256,48 @@ window.addEventListener('scroll',()=>document.getElementById('navbar').classList
   var cards=[].slice.call(document.querySelectorAll('[data-vw]'));
   if(!cards.length) return;
   var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  function play(c){var v=c.querySelector('video');var p=v.play();if(p&&p.catch)p.catch(function(){});c.classList.add('is-playing');c.dataset.started='1';}
-  function pause(c){c.querySelector('video').pause();c.classList.remove('is-playing');}
-  function setSound(c,on){var v=c.querySelector('video'),b=c.querySelector('.vw-sound');v.muted=!on;c.classList.toggle('has-sound',on);b.setAttribute('aria-pressed',on?'true':'false');b.setAttribute('aria-label',on?'Turn sound off':'Turn sound on');}
+  var canHover=window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+  var ratios=new Map(), manual=null, hovered=null, current=null;
+  function vid(c){return c.querySelector('video');}
+  function play(c){var p=vid(c).play();if(p&&p.catch)p.catch(function(){});c.classList.add('is-playing');}
+  function pause(c){vid(c).pause();c.classList.remove('is-playing');}
+  function setSound(c,on){var b=c.querySelector('.vw-sound');vid(c).muted=!on;c.classList.toggle('has-sound',on);if(b){b.setAttribute('aria-pressed',on?'true':'false');b.setAttribute('aria-label',on?'Turn sound off':'Turn sound on');}}
+  function only(c){cards.forEach(function(o){if(o!==c){pause(o);setSound(o,false);}});}
+  function pick(){
+    if(manual) return;
+    var best=hovered, top=0.6;
+    if(!best && !reduce){cards.forEach(function(c){var r=ratios.get(c)||0;if(c.dataset.stopped!=='1'&&r>=top+0.001){top=r;best=c;}});}
+    if(best===current) return;
+    if(current) pause(current);
+    current=best;
+    if(best) play(best);
+  }
   cards.forEach(function(c){
-    var v=c.querySelector('video');
     c.querySelector('.vw-play').addEventListener('click',function(){
-      if(v.paused){cards.forEach(function(o){if(o!==c&&o.classList.contains('has-sound')){setSound(o,false);}});play(c);}else{pause(c);}
+      if(vid(c).paused){only(c);manual=c;current=c;c.dataset.stopped='0';play(c);}
+      else{pause(c);setSound(c,false);c.dataset.stopped='1';if(manual===c)manual=null;current=null;}
     });
-    v.addEventListener('click',function(){pause(c);});
-    c.querySelector('.vw-sound').addEventListener('click',function(e){
+    var sb=c.querySelector('.vw-sound');
+    if(sb) sb.addEventListener('click',function(e){
       e.stopPropagation();var on=!c.classList.contains('has-sound');
-      if(on){cards.forEach(function(o){if(o!==c){setSound(o,false);}});}
-      setSound(c,on);if(on&&v.paused)play(c);
+      if(on){only(c);manual=c;current=c;c.dataset.stopped='0';play(c);}
+      setSound(c,on);
     });
+    if(canHover){
+      c.addEventListener('mouseenter',function(){hovered=c;c.dataset.stopped='0';pick();});
+      c.addEventListener('mouseleave',function(){if(hovered===c)hovered=null;pick();});
+    }
   });
   if(!('IntersectionObserver' in window)){cards.forEach(function(c){c.classList.add('visible');});return;}
   var reveal=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('visible');reveal.unobserve(e.target);}});},{threshold:0.1});
-  var auto=new IntersectionObserver(function(es){es.forEach(function(e){
-    var c=e.target;
-    if(e.isIntersecting){ if(!reduce && (!c.dataset.started || c.dataset.auto==='1')){c.dataset.auto='1';play(c);} }
-    else if(!c.querySelector('video').paused){pause(c);}
-  });},{threshold:0.6});
-  cards.forEach(function(c){reveal.observe(c);auto.observe(c);
-    c.querySelector('.vw-play').addEventListener('click',function(){c.dataset.auto='0';},true);
-  });
+  var seen=new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      ratios.set(e.target,e.intersectionRatio);
+      if(e.intersectionRatio<0.2 && manual===e.target){pause(manual);setSound(manual,false);manual=null;current=null;}
+    });
+    pick();
+  },{threshold:[0,0.2,0.6,0.8,1]});
+  cards.forEach(function(c){reveal.observe(c);seen.observe(c);});
 })();
 </script>
 </body>
