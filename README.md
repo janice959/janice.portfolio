@@ -6,7 +6,7 @@
 
 The source of my personal portfolio, live at **[janicewillafrancisco.com](https://www.janicewillafrancisco.com)**.
 
-I'm a freelance web designer and AI video creator based in the Philippines, building conversion-focused websites and AI-powered videos for small businesses worldwide. This site is where clients see my work, my process, and how to start a project with me.
+I'm a freelance web designer and AI video creator based in the Philippines, building conversion-focused websites and AI-powered videos for small businesses. This site shows my work, my process, and how to start a project with me.
 
 ## What's inside
 
@@ -15,7 +15,7 @@ I'm a freelance web designer and AI video creator based in the Philippines, buil
 - **Services** — web design, AI video editing and creation, SEO and AI-assisted business support
 - **Process & pricing** — a 7-day timeline for standard websites, with starting prices
 - **Skills and experience**
-- **Showreel** — an auto-playing reel of 8 live client and demo sites
+- **Showreel** — an auto-playing reel of my own business site and 7 live concept sites
 - **Contact form** — delivered straight to my inbox
 
 ## How it's built
